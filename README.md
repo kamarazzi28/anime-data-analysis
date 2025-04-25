@@ -31,7 +31,7 @@ Tento projekt byl vytvořen v rámci semestrální práce pro předmět **Zákla
 ## 📁 Struktura repozitáře
 
 ```
-📂 anime-predikce-zda/ 
+📂 zda-anime-predikce/ 
 ├── 📂 data/ # Datasety, vstupní a přečištěná data 
 ├── 📂 notebooks/ # Analýza a modelování v Jupyteru 
 ├── 📂 figures/ # Exportované vizualizace a grafy 
