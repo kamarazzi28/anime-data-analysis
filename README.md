@@ -17,6 +17,7 @@ Tento projekt byl vytvořen v rámci semestrální práce pro předmět **Zákla
 | Python (pandas, sklearn, seaborn, matplotlib) | Analýza dat, vizualizace, predikce |
 | Kaggle dataset         | Zdroj dat                                 |
 | Jupyter Notebook       | Implementace analýzy                      |
+| Gitlab                 | Správa verzí projektu                      |
 
 ---
 
@@ -34,9 +35,7 @@ Tento projekt byl vytvořen v rámci semestrální práce pro předmět **Zákla
 📂 zda-anime-predikce/ 
 ├── 📂 data/ # Datasety, vstupní a přečištěná data 
 ├── 📂 notebooks/ # Analýza a modelování v Jupyteru 
-├── 📂 figures/ # Exportované vizualizace a grafy 
 ├── 📂 docs/ # Popisy, shrnutí a reflexe 
-├── 📂 .gitlab/ # CI/CD konfigurace (volitelné) 
 ├── README.md # Tento soubor
 ```
 
